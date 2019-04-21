@@ -28,7 +28,7 @@ The objective of this ICP was to learn how to use NodeMCU and construct a simple
 This ICP was about NodeMCU and integrating it with the App.
 
 # **Circuit Diagram**
-[Circuit Diagram](https://drive.google.com/open?id=1vJUTXpC8bC0Nd1WDU0-KJeC_I2KT3iR1)
+[Circuit Diagram](https://drive.google.com/open?id=10T3rW2jTrXMfe4qWhEaDwu1wXijNi0d5)
 
 # **Video**
 ***
