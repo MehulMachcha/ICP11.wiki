@@ -1,6 +1,6 @@
 # **Introduction**
 ***
-In ICP13 we programmed NAO robot to say the weather.
+In ICP14 we programmed NAO robot to say the weather.
 
 # **Objectives**
 ***
