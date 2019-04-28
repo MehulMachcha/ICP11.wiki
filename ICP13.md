@@ -28,7 +28,7 @@ This ICP was about NAO robot and learning how to code in it.
 
 # **Circuit Diagram**
 ***
-
+None
 
 # **Video**
 ***
