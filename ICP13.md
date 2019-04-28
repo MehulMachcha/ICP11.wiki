@@ -1,6 +1,3 @@
-welcome to ICP13
-
-Welcome to the ICP12 wiki!
 # **Introduction**
 ***
 In ICP13 we programmed NAO robot to say the weather.
